@@ -1,5 +1,5 @@
 {
-  "openai/openai-python": "v3.63.0",
+  "openai/openai-python": "v3.65.0",
   "stripe/stripe-node": "v23.2.0",
   "anthropics/anthropic-sdk-python": "v2.17.0",
   "langchain-ai/langchain": "langchain-core==1.9.1",
@@ -16,7 +16,7 @@
   "prisma/prisma": "7.10.1",
   "drizzle-team/drizzle-orm": "0.45.4",
   "vercel/vercel": "@vercel/static-build@2.11.13",
-  "railwayapp/cli": "v5.77.1",
+  "railwayapp/cli": "v5.77.2",
   "wevm/wagmi": "@wagmi/vue@0.5.35",
   "wevm/viem": "viem@2.58.10",
   "solana-labs/solana-web3.js": "v3.2.1",
