@@ -1,10 +1,10 @@
 {
-  "openai/openai-python": "v3.65.0",
+  "openai/openai-python": "v3.66.0",
   "stripe/stripe-node": "v23.2.0",
-  "anthropics/anthropic-sdk-python": "v2.17.0",
+  "anthropics/anthropic-sdk-python": "v2.18.0",
   "langchain-ai/langchain": "langchain-core==1.9.2",
   "langchain-ai/langchainjs": "langchain@1.6.10",
-  "huggingface/transformers": "v5.26.0",
+  "huggingface/transformers": "v5.27.0",
   "vercel/next.js": "v16.5.0",
   "remix-run/remix": "remix@3.4.0",
   "withastro/astro": "@astrojs/vercel@12.0.0",
