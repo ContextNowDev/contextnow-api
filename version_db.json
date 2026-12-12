@@ -16,7 +16,7 @@
   "prisma/prisma": "7.10.1",
   "drizzle-team/drizzle-orm": "0.45.4",
   "vercel/vercel": "@vercel/static-build@2.11.13",
-  "railwayapp/cli": "v5.81.0",
+  "railwayapp/cli": "v5.81.1",
   "wevm/wagmi": "@wagmi/vue@0.5.35",
   "wevm/viem": "viem@2.58.13",
   "solana-labs/solana-web3.js": "v3.2.1",
