@@ -20,7 +20,7 @@
   "wevm/wagmi": "@wagmi/vue@0.5.35",
   "wevm/viem": "viem@2.58.14",
   "solana-labs/solana-web3.js": "v3.2.1",
-  "ethers-io/ethers.js": "v6.17.0",
+  "ethers-io/ethers.js": "v6.18.0",
   "vitest-dev/vitest": "v5.1.2",
   "microsoft/playwright": "v1.66.1"
 }
