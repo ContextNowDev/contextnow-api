@@ -10,7 +10,7 @@
   "withastro/astro": "@astrojs/vercel@12.0.2",
   "twilio/twilio-node": "6.4.1",
   "sendgrid/sendgrid-nodejs": "8.1.6",
-  "supabase/supabase-js": "v2.120.1",
+  "supabase/supabase-js": "v2.121.0",
   "mongodb/node-mongodb-native": "v7.10.1",
   "planetscale/database-js": "v2.0.0",
   "prisma/prisma": "7.10.1",
