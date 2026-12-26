@@ -2,7 +2,7 @@
   "openai/openai-python": "v3.76.1",
   "stripe/stripe-node": "v23.4.0",
   "anthropics/anthropic-sdk-python": "v2.25.0",
-  "langchain-ai/langchain": "langchain-core==1.9.6",
+  "langchain-ai/langchain": "langchain-core==1.9.7",
   "langchain-ai/langchainjs": "@langchain/anthropic@1.6.12",
   "huggingface/transformers": "v5.27.1",
   "vercel/next.js": "v16.5.3",
