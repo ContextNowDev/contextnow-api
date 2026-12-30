@@ -1,5 +1,5 @@
 {
-  "openai/openai-python": "v3.76.1",
+  "openai/openai-python": "v3.77.0",
   "stripe/stripe-node": "v23.4.0",
   "anthropics/anthropic-sdk-python": "v2.25.0",
   "langchain-ai/langchain": "langchain-core==1.9.8",
@@ -18,7 +18,7 @@
   "vercel/vercel": "@vercel/static-build@2.11.13",
   "railwayapp/cli": "v5.91.2",
   "wevm/wagmi": "@wagmi/vue@0.5.35",
-  "wevm/viem": "viem@2.58.16",
+  "wevm/viem": "viem@2.58.17",
   "solana-labs/solana-web3.js": "v3.2.1",
   "ethers-io/ethers.js": "v6.18.0",
   "vitest-dev/vitest": "v5.1.2",
