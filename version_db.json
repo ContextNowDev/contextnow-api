@@ -7,7 +7,7 @@
   "huggingface/transformers": "v5.27.1",
   "vercel/next.js": "v16.5.3",
   "remix-run/remix": "remix@3.5.0",
-  "withastro/astro": "@astrojs/node@11.2.3",
+  "withastro/astro": "astro@7.5.5",
   "twilio/twilio-node": "6.4.1",
   "sendgrid/sendgrid-nodejs": "8.1.6",
   "supabase/supabase-js": "v2.121.0",
